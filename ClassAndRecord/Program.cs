@@ -11,6 +11,11 @@ Console.WriteLine(r1 == r2); // True: Value equality
 // C# lets record types override how equality works —
 // so the comparison logic is different even though both are heap-allocated.
 
+// Mutability:
+
+var r2_1 = r1 with { Age = 2643 };
+Console.WriteLine(r2_1.Age);
+
 internal class PersonClass
 {
     public required string Name { get; set; }
