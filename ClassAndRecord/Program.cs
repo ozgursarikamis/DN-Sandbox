@@ -16,6 +16,11 @@ Console.WriteLine(r1 == r2); // True: Value equality
 var r2_1 = r1 with { Age = 2643 };
 Console.WriteLine(r2_1.Age);
 
+// Deconstruction and Positional Syntax:
+var person = new PersonRecord("Oz", 0);
+var (n, a) = person;  // Deconstructs automatically
+Console.WriteLine($"Name: {n} | Age: {a}");
+
 internal class PersonClass
 {
     public required string Name { get; set; }
