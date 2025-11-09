@@ -68,3 +68,13 @@ internal class PersonClass
 }
 
 internal record PersonRecord (string Name, int Age);
+
+
+/*
+ *Rule of Thumb
+
+   Use class when the object’s identity matters (e.g., Customer, Order).
+
+   Use record when the object’s data matters (e.g., OrderDto, GeoPoint, EventData).
+ *
+ */
