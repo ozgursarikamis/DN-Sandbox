@@ -24,4 +24,11 @@ public class ExportController : ControllerBase
             return StatusCode(499, "Client Closed Request");
         }
     }
+
+    [HttpGet, Route("bad-request")]
+    public async Task<IActionResult> SomeRequest()
+    {
+        await Task.Delay(1);
+        return StatusCode(StatusCodes.Status401Unauthorized, new { Message = "This is a bad request" });
+    }
 }
